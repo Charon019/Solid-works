@@ -1,0 +1,6 @@
+git init
+git add -A
+git commit -m "Initial SolidWorks workshop site"
+git branch -M main
+git remote add origin https://github.com/<your-username>/solidworks-workshop-site.git
+git push -u origin main
